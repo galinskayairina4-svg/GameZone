@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+        <div class="container nav">
+
+            <div class="logo">
+                GameZone
+            </div>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#games">Игры</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <button id="themeToggle" class="theme-btn">
+                🌙
+            </button>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>
+                Лучший игровой портал 2026
+            </h1>
+
+            <p>
+                Новости, обзоры, рейтинги и самые популярные игры.
+            </p>
+
+            <a href="#games" class="hero-btn">
+                Смотреть игры
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ADVANTAGES -->
+
+    <section class="advantages">
+
+        <div class="container advantages-grid">
+
+            <div class="adv-card">
+                <h3>🎮 Топ игры</h3>
+                <p>Самые популярные игры года.</p>
+            </div>
+
+            <div class="adv-card">
+                <h3>🔥 Новости</h3>
+                <p>Свежие игровые новости каждый день.</p>
+            </div>
+
+            <div class="adv-card">
+                <h3>⭐ Обзоры</h3>
+                <p>Честные рейтинги и отзывы.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GAMES -->
+
+    <section class="games-section" id="games">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Популярные игры
+            </h2>
+
+            <div class="games-grid" id="gamesGrid">
+
+               
+
+                <div class="game-card">
+                    <img src="cyberpunk-2077.jpg" alt="">
+                    <div class="game-content">
+                        <h3>Cyberpunk 2077</h3>
+                        <p>RPG / Action</p>
+                        <span>⭐ 9.1</span>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <img src="GTA5.jpg" alt="">
+                    <div class="game-content">
+                        <h3>GTA V</h3>
+                        <p>Open World</p>
+                        <span>⭐ 9.5</span>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <img src="minecraft.jpg" alt="">
+                    <div class="game-content">
+                        <h3>Minecraft</h3>
+                        <p>Sandbox</p>
+                        <span>⭐ 9.0</span>
+                    </div>
+                </div>
+
+                <div class="game-card hidden">
+                    <img src="FLz1p-8VgAM0BYk.jpg" alt="">
+                    <div class="game-content">
+                        <h3>Elden Ring</h3>
+                        <p>Fantasy RPG</p>
+                        <span>⭐ 9.7</span>
+                    </div>
+                </div>
+
+                <div class="game-card hidden">
+                    <img src="CS22.jpg" alt="">
+                    <div class="game-content">
+                        <h3>CS2</h3>
+                        <p>Shooter</p>
+                        <span>⭐ 8.9</span>
+                    </div>
+                </div>
+
+                <div class="game-card hidden">
+                    <img src="Fortnite1.jpg" alt="">
+                    <div class="game-content">
+                        <h3>Fortnite</h3>
+                        <p>Battle Royale</p>
+                        <span>⭐ 8.8</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="center">
+                <button id="showMoreBtn" class="show-btn">
+                    Показать ещё
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    
+
+<section class="news-section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Игровые новости
+        </h2>
+
+        <div class="news-grid">
+
+            <div class="news-card">
+                <img src="gta_5.jpg" alt="">
+                <div class="news-content">
+                    <h3>Новый трейлер GTA VI</h3>
+                    <p>
+                        Rockstar Games показали новый геймплей.
+                    </p>
+                    <button>Читать</button>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <img src="cs2.jpg" alt="">
+                <div class="news-content">
+                    <h3>Обновление CS2</h3>
+                    <p>
+                        Valve выпустили крупный патч.
+                    </p>
+                    <button>Читать</button>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <img src="minecraft 2.jpg" alt="">
+                <div class="news-content">
+                    <h3>Minecraft 2?</h3>
+                    <p>
+                        В сети появились новые слухи.
+                    </p>
+                    <button>Читать</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <section class="reviews" id="reviews">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Отзывы игроков
+            </h2>
+
+            <div class="reviews-grid">
+
+                <div class="review-card">
+                    <p>
+                        “Лучший сайт про игры!”
+                    </p>
+                    <h4>— Алексей</h4>
+                </div>
+
+                <div class="review-card">
+                    <p>
+                        “Очень красивый дизайн.”
+                    </p>
+                    <h4>— Марина</h4>
+                </div>
+
+                <div class="review-card">
+                    <p>
+                        “Удобно смотреть рейтинги.”
+                    </p>
+                    <h4>— Дмитрий</h4>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Обратная связь
+            </h2>
+
+            <form id="contactForm" class="contact-form">
+
+                <input type="text" id="name" placeholder="Ваше имя" required>
+
+                <input type="email" id="email" placeholder="Ваш Email" required>
+
+                <textarea id="message" placeholder="Сообщение" required></textarea>
+
+                <button type="submit">
+                    Отправить
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+<section class="subscribe">
+
+    <div class="container">
+
+        <h2>Подпишись на новости</h2>
+
+        <form class="subscribe-form">
+            <input type="email" placeholder="Введите email">
+            <button>Подписаться</button>
+        </form>
+
+    </div>
+
+</section>
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>
+                © 2026 GameZone. Все права защищены.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

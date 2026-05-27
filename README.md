@@ -4,5 +4,13 @@ GameZone — это одностраничный веб‑сайт, посвящ
 Проект отличается современным дизайном, адаптивной версткой и интерактивными элементами интерфейса.
 На сайте представлены: популярные игры; игровые новости и обзоры; рейтинги; отзывы пользователей; переключение темы интерфейса. 
 Основные возможности: Каталог популярных игр; Переключение светлой и тёмной темы; Полностью адаптивный интерфейс; Быстрая загрузка страниц; Современный UI-дизайн.
-Главная страница сайта: ...
+Главная страница сайта:
   <img width="1875" height="918" alt="image" src="https://github.com/user-attachments/assets/bea5f177-4708-4323-82e0-5902fb74a005" />
+Популярные игры
+  <img width="1470" height="633" alt="image" src="https://github.com/user-attachments/assets/33328727-a4d3-455f-b746-891b49b946e5" />
+Новости
+  <img width="1508" height="656" alt="image" src="https://github.com/user-attachments/assets/81f1c4ab-7e27-4125-8d93-45725f81377a" />
+Отзывы, а так же обратная связь
+  <img width="1291" height="784" alt="image" src="https://github.com/user-attachments/assets/d7a020b9-d06f-424f-968c-14b57fa36b1b" />
+Подписаться на новости
+  <img width="1381" height="709" alt="image" src="https://github.com/user-attachments/assets/5460f7d0-f56e-484d-8a6d-4b1f27528639" />
